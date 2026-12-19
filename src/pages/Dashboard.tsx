@@ -296,8 +296,6 @@ function Dashboard() {
           )}
         </div>
       )}
-      
-
 
       {/* RESTRICTION CARD */}
       <div className="bg-white flex-col flex justify-center items-center w-[calc(100%-2rem)] sm:w-fit mx-auto shadow-sm rounded overflow-hidden mb-10">
