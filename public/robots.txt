@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://echo-gwa-calculator.vercel.app/sitemap.xml
